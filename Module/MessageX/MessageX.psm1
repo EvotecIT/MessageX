@@ -15,8 +15,8 @@ $PowerForgeDevelopmentBinaryRoot = [IO.Path]::GetFullPath([IO.Path]::Combine($PS
 $PowerForgeDevelopmentBinaryMode = 'Environment'
 $PowerForgeDevelopmentBinaryEnvironmentVariable = 'MESSAGEX_USE_DEVELOPMENT_BINARIES'
 $PowerForgeDevelopmentConfigurationEnvironmentVariable = 'MESSAGEX_DEVELOPMENT_CONFIGURATION'
-$PowerForgeDevelopmentCoreFrameworks = @('net8.0', 'net472')
-$PowerForgeDevelopmentDesktopFrameworks = @('net472', 'net8.0')
+$PowerForgeDevelopmentCoreFrameworks = @('net10.0', 'net472')
+$PowerForgeDevelopmentDesktopFrameworks = @('net472', 'net10.0')
 $PowerForgeDevelopmentUseAssemblyLoadContext = $false
 $PowerForgeDevelopmentEnabled = $false
 if ($PowerForgeDevelopmentBinaryMode -eq 'Auto') {

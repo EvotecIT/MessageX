@@ -1,6 +1,6 @@
 # MessageX.Discord
 
-`MessageX.Discord` is an owned, `System.Text.Json`-based Discord protocol client for incoming webhooks, bot REST delivery, embeds, attachments, and interaction signature verification. It targets .NET Framework 4.7.2, .NET 8, and .NET 10 without Discord.Net, NetCord, or Newtonsoft.Json.
+`MessageX.Discord` is an owned, `System.Text.Json`-based Discord protocol client for incoming webhooks, bot REST delivery, embeds, attachments, and interaction signature verification. It targets .NET Framework 4.7.2 and .NET 10 without Discord.Net, NetCord, or Newtonsoft.Json.
 
 ```csharp
 using MessageX.Discord;

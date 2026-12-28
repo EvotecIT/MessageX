@@ -44,7 +44,7 @@ The `0.1.0` NuGet packages were published on 10 December 2026, before the live c
 - Discord interaction follow-up, original-response update/delete, and follow-up lifecycle with explicit token expiry.
 - Shared routing, acknowledgement deadlines, bounded synchronous dispatch, deduplication, retries, dead-letter behavior, health state, and DbaClientX persistence.
 - Compiled PowerShell cmdlets and provider-native builders over the C# libraries.
-- .NET Framework 4.7.2 and .NET 8 module builds; .NET 10 remains on justified library targets.
+- .NET Framework 4.7.2 and .NET 10 module builds.
 
 ## Verified candidate baseline
 

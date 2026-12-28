@@ -1,6 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFrameworks>net8.0;net10.0</TargetFrameworks>
+    <TargetFrameworks>net10.0</TargetFrameworks>
     <Title>MessageX Discord ASP.NET Core Hosting</Title>
     <Description>Thin verified Discord interaction endpoint adapter for MessageX ASP.NET Core hosts.</Description>
     <AssemblyName>MessageX.Discord.Hosting.AspNetCore</AssemblyName>

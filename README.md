@@ -396,9 +396,9 @@ Realtime transports are deliberately outside the first package candidate. Slack 
 
 ## Supported runtimes
 
-- `MessageX.Core`, provider libraries, hosting core, and `MessageX.PowerShell`: .NET Framework 4.7.2, .NET 8, and .NET 10 where the project contract allows it.
-- ASP.NET Core hosting and DbaClientX persistence: .NET 8 and .NET 10.
-- PowerShell: Windows PowerShell 5.1 and supported PowerShell 7 runtimes through target-specific binary assets.
+- `MessageX.Core`, provider libraries, hosting core, and `MessageX.PowerShell`: .NET Framework 4.7.2 and .NET 10 where the project contract allows it.
+- ASP.NET Core hosting and DbaClientX persistence: .NET 10.
+- PowerShell: Windows PowerShell 5.1 and PowerShell 7.6 or later through target-specific binary assets.
 
 ## Build and test
 

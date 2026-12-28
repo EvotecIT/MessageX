@@ -6,4 +6,4 @@ The host calls `AddMessageXTeamsHosting()` to register the safe versioned Teams 
 
 `router.OnTeamsApproval` handles the buttons of a `MessageCardApproval`, and `TeamsCardActionResponse` answers the person with a new card or a short text. For card actions and reactions, `Envelope.Message` identifies the message with the card, so `TeamsClient.UpdateAsync` can change it for everyone.
 
-The hosting package targets modern .NET because the Microsoft Teams SDK does. `MessageX.Teams` continues to target .NET Framework 4.7.2, .NET 8, and .NET 10 for reusable message composition and delivery.
+The hosting package targets modern .NET because the Microsoft Teams SDK does. `MessageX.Teams` continues to target .NET Framework 4.7.2 and .NET 10 for reusable message composition and delivery.

@@ -18,7 +18,7 @@ Import-Module MessageX
 Get-Command -Module MessageX
 ```
 
-Packaged modules load the included assemblies for Windows PowerShell 5.1 (`net472`) or PowerShell on .NET 8/10 (`net8.0`/`net10.0`). They do not require a source checkout or development environment variables.
+Packaged modules load the included assemblies for Windows PowerShell 5.1 (`net472`) or PowerShell on .NET 10 (`net10.0`). They do not require a source checkout or development environment variables.
 
 ## Repository examples
 
