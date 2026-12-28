@@ -5,11 +5,6 @@
       "messagex.core": {
         "type": "Project"
       }
-    },
-    "net8.0": {
-      "messagex.core": {
-        "type": "Project"
-      }
     }
   }
 }

@@ -76,7 +76,7 @@ A request is repeated only after HTTP 429, when the provider says how long to wa
 
 ## Runtime rule
 
-The PowerShell module targets .NET Framework 4.7.2 for Windows PowerShell 5.1 and .NET 8 for PowerShell 7. Reusable provider libraries also target .NET 10 where their separate consumers need it. ASP.NET Core and persistence packages target modern .NET only. New APIs must compile warning-free on every target declared by their owning project.
+The PowerShell module targets .NET Framework 4.7.2 for Windows PowerShell 5.1 and .NET 10 for PowerShell 7.6 or later. Reusable provider libraries target the same frameworks. ASP.NET Core and persistence packages target modern .NET only. New APIs must compile warning-free on every target declared by their owning project.
 
 The `0.1.0` provider packages are not marked trim-safe or Native AOT compatible. Their provider JSON renderers currently use reflection-based `System.Text.Json` metadata. A source-generated serialization context and a runnable trimmed/AOT consumer are required before either capability can be advertised.
 

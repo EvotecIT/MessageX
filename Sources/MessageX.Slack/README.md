@@ -1,6 +1,6 @@
 # MessageX.Slack
 
-`MessageX.Slack` is an owned, `System.Text.Json`-based Slack protocol client for incoming webhooks and authenticated bot delivery through `chat.postMessage`. It targets .NET Framework 4.7.2, .NET 8, and .NET 10 without SlackNet or Newtonsoft.Json.
+`MessageX.Slack` is an owned, `System.Text.Json`-based Slack protocol client for incoming webhooks and authenticated bot delivery through `chat.postMessage`. It targets .NET Framework 4.7.2 and .NET 10 without SlackNet or Newtonsoft.Json.
 
 ```csharp
 using MessageX.Slack;

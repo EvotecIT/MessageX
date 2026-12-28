@@ -1,6 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFrameworks>net8.0;net10.0</TargetFrameworks>
+    <TargetFrameworks>net10.0</TargetFrameworks>
     <Title>MessageX DbaClientX Persistence</Title>
     <Description>DbaClientX-backed durable inbox and transactional outbox for MessageX.</Description>
     <AssemblyName>MessageX.Persistence.DbaClientX</AssemblyName>
